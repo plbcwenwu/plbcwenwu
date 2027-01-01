@@ -29,3 +29,27 @@ All verified by real calls, not just signup pages.
 
 Rule of thumb: free is only free if overage hard-stops. Anything that can silently
 start charging gets a switch, a cap, or a pass.
+
+## Update 2027-01-01
+
+- **Qiniu Conatus promo ended** — the 100M tokens/day free campaign closed on
+  2026-12-31 23:59 as scheduled. Bulk work rotated to the next-expiring quota
+  (SCNet) instead of chasing a renewal. Lesson: sort free quotas by expiry and
+  burn them in that order; anything non-expiring stays as last-resort backup.
+- **Keenable (search API)** — claimed via Google sign-in, no card. Free tier is
+  $400/month of credit; search is $4 per 1,000 calls, so roughly 100k searches
+  a month, resetting on the 1st. Verified with a real search call right after
+  claiming; quota counter in the console matched.
+- **Adaption Labs** — Free plan with 1,000 credits that do not expire, no
+  payment method attached. OpenAI-compatible endpoint. Keeping it as the
+  fallback of last resort precisely because it never expires.
+- **AWS Free Tier** — registered and claimed $120 in credits ($100 Free Tier
+  plus $20 from a budget-setup task), valid to 2028-01-01. Set a $1 monthly
+  budget alert before touching anything else. Gotcha: the email verification
+  link only worked in the same browser session that registered; switching
+  browsers/devices gave "Bad request" on login. Verify first, explore later.
+- **link-vet (local tool)** — a small pure-stdlib Python checker I now run
+  before installing any third-party skill/MCP server someone shares. It flags
+  risky patterns fast, but it also false-positived hard on one of my own
+  benign backup tools, so it is a first-pass sieve plus manual review, never
+  the final word.
